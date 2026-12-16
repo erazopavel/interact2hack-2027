@@ -1,15 +1,24 @@
 # Contenido provisional y dónde reemplazarlo
 
-Todo lo provisional está marcado en `index.html` con un comentario `<!-- PROVISIONAL: ... -->` y el atributo `data-provisional`. Para encontrarlo, busca `PROVISIONAL` en el archivo.
+Todo lo provisional está marcado en `index.html` con el atributo `data-provisional`. Para encontrarlo, busca `data-provisional` en el archivo.
 
 | Contenido | Dónde está en `index.html` | Qué hacer cuando la organización lo confirme |
 |---|---|---|
-| Aliados 2027 (logos y niveles) | Sección Inicio → `ul.allies-list` | Cambiar cada `<li>` por el logo (`<img>` con `alt` = nombre de la empresa) en su nivel |
-| Retos 2027 (nombre, empresa, categoría, descripción) | Sección Retos → `div.challenge-grid` | Reemplazar «RETO 0X» y «Empresa, categoría y descripción por confirmar» en cada tarjeta |
-| Premios 2027 | Sección Retos → `section.prizes` | Añadir montos y condiciones; borrar «por confirmar» |
-| Precios 2027 | Sección Evento → `section#inscripcion` | Escribir la tarifa por tipo de participante (2026: USD 10 USFQ y colegios, USD 15 público general) |
-| Enlace de inscripción | `a#enlace-inscripcion` | Quitar `aria-disabled="true"`, añadir `href="ENLACE"` y cambiar el texto a «INSCRÍBETE». También apuntar los botones «INSCRÍBETE» del menú y del inicio a ese enlace si se prefiere ir directo |
-| Respuestas de preguntas frecuentes | Sección Evento → `section.faq` | Reemplazar cada respuesta y borrar el aviso `p.faq-note` |
-| Horarios de cada día | Sección Evento → `section.days` | Añadir la agenda detallada en cada tarjeta de día |
+| Empresa y brief de cada reto | §02 Retos → `p.reveal-note` dentro de cada `article.mission-panel` | Cambiar «se revelan el viernes 19» por la empresa y el resumen del reto |
+| Valor de la inscripción | §06 Inscripción → `dd[data-provisional="precios 2027"]` en el ticket | Escribir la tarifa por tipo de participante (2026: USD 10 USFQ y colegios, USD 15 público general) |
+| Horarios de cada día | §04 Cronograma → `p.day-note` | Añadir la agenda detallada en cada `article.day-panel` y borrar el aviso |
+| Aliados 2027 adicionales | §07 Aliados → `div.tier--present` | Añadir nombres o logos confirmados en su nivel |
 
-Confirmado por el brief (no es provisional): fechas del evento, fechas de inscripción, 5 retos, cifras 2025 y 2026, marca «Señal Neón», videos recap.
+## Confirmado (fuente: brief del proyecto y sitio oficial interact2hack.com, consultado el 16 de diciembre de 2026)
+
+- Fechas: 19, 20 y 21 de febrero de 2027, Campus Cumbayá.
+- Inscripciones: early bird del 5 al 20 de enero; general desde el 21 de enero. Prerregistro abierto en el sitio oficial.
+- Cuatro retos: Videojuegos, Diseño UX-UI, Desarrollo y Marketing (con sus descripciones oficiales).
+- Presentan 2027: NTT DATA y Supabase. Organizan: USFQ Medios Interactivos y NESTLab. Auspiciantes 2026: DeUna, Netlife, North Highland, TECNOPOP, Alpina, DigiPower, IT Ahora, iShop y Khuna.
+- Cifras: 139 participantes (2025); 247 participantes, 55 soluciones, 53 mentores y 27 instituciones (2026).
+- Preguntas frecuentes: respuestas oficiales del sitio del evento.
+- Contacto: aparra@usfq.edu.ec · 099 801 5940.
+
+## Recursos externos
+
+Las tres imágenes de Nooby (la mascota) se cargan desde el servidor del sitio oficial (`framerusercontent.com`). Si algún día dejan de estar disponibles, se ocultan solas sin romper la página. Para no depender de ese servidor, se pueden descargar a `img/` y cambiar las rutas.

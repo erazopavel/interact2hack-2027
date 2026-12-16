@@ -20,13 +20,16 @@ Conseguir inscripciones: que quien llega entienda en segundos qué es el evento,
 ## Estructura
 
 ```
-index.html                  Sitio completo (HTML, CSS y JS)
+index.html                  Sitio completo (HTML, CSS y JS, sin librerías)
 img/                        Fotos y logos oficiales, en JPG comprimido y PNG
 CONTENIDO-PROVISIONAL.md    Qué contenido es provisional y dónde reemplazarlo
+DECISIONES-DE-DISENO.md     Auditoría, dirección de arte y decisiones del rediseño (v2)
 README.md                   Este archivo
 ```
 
-El sitio es una página con tres pantallas (**Inicio**, **Retos** y **Evento**) que se cambian con el menú sin recargar.
+Es una sola página con ocho secciones: Hero, §01 Evento, §02 Retos (selección de misiones + «Encuentra tu reto»), §03 Experiencia de 32 horas, §04 Cronograma, §05 Impacto (cifras, galería y videos), §06 Inscripción (ticket), §07 Aliados y §08 FAQ.
+
+**Versiones:** `v1-entrega` (etiqueta en Git) es la versión anterior de tres pantallas; `main` es el rediseño v2.
 
 ## Cómo ejecutarlo en tu computadora
 
@@ -48,19 +51,20 @@ Luego abre http://localhost:8000
 
 ## Requisitos del brief que cumple
 
-- **Mobile-first** desde 360 px, con versiones para celular, tablet (desde 651 px) y escritorio (desde 861 px), sin scroll horizontal.
-- **Botón «Inscríbete» siempre visible** en la barra fija superior.
+- **Mobile-first** desde 360 px, con versiones para celular, tablet (desde 760 px) y escritorio (desde 1080 px), sin scroll horizontal.
+- **Botón «Inscríbete» siempre accesible** en la barra superior (que reaparece al subir) y en el menú móvil.
 - **Accesibilidad WCAG AA:** contraste, HTML semántico (`header`, `nav`, `main`, `footer`, encabezados en orden), texto alternativo en las fotos, navegación con teclado y foco visible, áreas táctiles de 44 px o más, enlace «Ir al contenido».
 - **«Reducir movimiento»:** todas las animaciones se apagan si la persona lo pidió en su sistema.
 - **Videos de YouTube** que solo cargan al hacer clic.
 - **Imágenes optimizadas** con carga diferida (`loading="lazy"`).
 - **Título, descripción, favicon y Open Graph** para compartir el enlace.
-- **Contenido provisional marcado** en el código (`<!-- PROVISIONAL -->` y `data-provisional`) y listado en `CONTENIDO-PROVISIONAL.md`.
+- **Contenido provisional marcado** en el código (`data-provisional`) y listado en `CONTENIDO-PROVISIONAL.md`.
+- **Inscripción real:** el botón lleva al prerregistro oficial; no hay formularios simulados ni precios inventados.
 
 ## Proceso de diseño
 
-Arquitectura de información → tres wireframes de escritorio → mockups (V1, V2 «Neón/Glitch») → V3 final → versiones de celular y tablet → implementación. Todo está en el archivo de Figma del proyecto.
+Arquitectura de información → tres wireframes de escritorio → mockups (V1, V2 «Neón/Glitch») → V3 final → versiones de celular y tablet → implementación v1 → auditoría frente al sitio oficial → rediseño v2. Ver `DECISIONES-DE-DISENO.md`.
 
 ## Créditos
 
-Fotos, logos y brandboard: Interact2Hack, USFQ Medios Interactivos y NESTLab (ediciones 2025 y 2026), entregados con el brief del proyecto. Algunas fotos incluyen a participantes menores de edad: no reutilizar fuera de este sitio.
+Fotos, logos y brandboard: Interact2Hack, USFQ Medios Interactivos y NESTLab (ediciones 2025 y 2026), entregados con el brief del proyecto. Nooby y los textos oficiales de retos y FAQ: sitio oficial interact2hack.com. Algunas fotos incluyen a participantes menores de edad: no reutilizar fuera de este sitio.
