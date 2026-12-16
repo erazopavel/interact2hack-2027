@@ -4,8 +4,8 @@ Todo lo provisional está marcado en `index.html` con el atributo `data-provisio
 
 | Contenido | Dónde está en `index.html` | Qué hacer cuando la organización lo confirme |
 |---|---|---|
-| Empresa y brief de cada reto | §02 Retos → `p.reveal-note` dentro de cada `article.mission-panel` | Cambiar «se revelan el viernes 19» por la empresa y el resumen del reto |
-| Valor de la inscripción | §06 Inscripción → `dd[data-provisional="precios 2027"]` en el ticket | Escribir la tarifa por tipo de participante (2026: USD 10 USFQ y colegios, USD 15 público general) |
+| Empresa y brief de cada reto | §02 Retos → `p.reveal-note` dentro de cada `article.mpanel` | Cambiar «se revelan el viernes 19» por la empresa y el resumen del reto |
+| Valor de la inscripción | §06 Inscripción → `dd[data-provisional="precios 2027"]` en el pase | Escribir la tarifa por tipo de participante (2026: USD 10 USFQ y colegios, USD 15 público general) |
 | Horarios de cada día | §04 Cronograma → `p.day-note` | Añadir la agenda detallada en cada `article.day-panel` y borrar el aviso |
 | Aliados 2027 adicionales | §07 Aliados → `div.tier--present` | Añadir nombres o logos confirmados en su nivel |
 
@@ -22,3 +22,8 @@ Todo lo provisional está marcado en `index.html` con el atributo `data-provisio
 ## Recursos externos
 
 Las tres imágenes de Nooby (la mascota) se cargan desde el servidor del sitio oficial (`framerusercontent.com`). Si algún día dejan de estar disponibles, se ocultan solas sin romper la página. Para no depender de ese servidor, se pueden descargar a `img/` y cambiar las rutas.
+
+## Contenido narrativo (no oficial, y así está indicado)
+
+- Las horas de §03 «32 horas en primera persona» son una representación narrativa, no el horario oficial.
+- Los perfiles del test (Game Maker, Experience Designer, Product Builder, Creative Strategist) y el pase descargable son conceptuales.

@@ -27,9 +27,9 @@ DECISIONES-DE-DISENO.md     Auditoría, dirección de arte y decisiones del redi
 README.md                   Este archivo
 ```
 
-Es una sola página con ocho secciones: Hero, §01 Evento, §02 Retos (selección de misiones + «Encuentra tu reto»), §03 Experiencia de 32 horas, §04 Cronograma, §05 Impacto (cifras, galería y videos), §06 Inscripción (ticket), §07 Aliados y §08 FAQ.
+Es una sola página con ocho secciones: Hero, §01 Evento, §02 Retos (selección de misiones + test «¿Qué tipo de hacker eres?»), §03 Experiencia de 32 horas, §04 Cronograma, §05 Impacto (cifras, galería y videos), §06 Inscripción (ticket), §07 Aliados y §08 FAQ.
 
-**Versiones:** `v1-entrega` (etiqueta en Git) es la versión anterior de tres pantallas; `main` es el rediseño v2.
+**Versiones:** `v1-entrega` (tres pantallas) y `v2-rediseno` son etiquetas de respaldo en Git; `main` es la **v3.0 «Mission Control»**: selección de misiones con memoria, test con tarjeta descargable, Nooby interactivo, narrativa de 32 horas, reporte de impacto y pase coleccionable descargable.
 
 ## Cómo ejecutarlo en tu computadora
 
@@ -59,7 +59,8 @@ Luego abre http://localhost:8000
 - **Imágenes optimizadas** con carga diferida (`loading="lazy"`).
 - **Título, descripción, favicon y Open Graph** para compartir el enlace.
 - **Contenido provisional marcado** en el código (`data-provisional`) y listado en `CONTENIDO-PROVISIONAL.md`.
-- **Inscripción real:** el botón lleva al prerregistro oficial; no hay formularios simulados ni precios inventados.
+- **Inscripción real:** el botón lleva al prerregistro oficial; no hay formularios simulados ni precios inventados. El pase y la tarjeta de perfil descargables indican que son conceptuales.
+- **Privacidad:** la misión elegida, el progreso y los secretos se guardan solo en el navegador (`localStorage`); el footer tiene un botón para reiniciarlos.
 
 ## Proceso de diseño
 
